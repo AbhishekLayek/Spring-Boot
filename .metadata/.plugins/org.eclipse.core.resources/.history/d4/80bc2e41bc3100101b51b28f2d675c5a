@@ -1,0 +1,6 @@
+server.port=8081
+spring.application.name=SpringBoot
+spring.datasource.url=jdbc:mysql://localhost:3306/springbootdb?createDatabaseIfNotExist=true
+spring.datasource.username=root
+spring.datasource.password=Abhi@1519
+spring.jpa.hibernate.ddl-auto=update
